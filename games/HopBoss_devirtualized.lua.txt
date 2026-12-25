@@ -1,4 +1,4 @@
--- Deobfuscated 99% luraph 15.2 by 4nza_ (Teddy hub Auto hop boss with api)
+
 
 local M = {}
 
